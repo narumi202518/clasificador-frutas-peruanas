@@ -15,11 +15,11 @@
     "tuna": "Tuna"
   },
   "img_size": 128,
-  "fecha_entrenamiento": "2026-12-06 18:37",
+  "fecha_entrenamiento": "2026-12-06 23:27",
   "n_imagenes": {
-    "train": 1003,
-    "val": 151,
-    "test": 172
+    "train": 1025,
+    "val": 149,
+    "test": 167
   },
   "modelos": {
     "tradicional": {
@@ -27,27 +27,27 @@
       "nombre": "Tradicional (Random Forest + rgb)",
       "hiperparametros": {
         "clasificador__max_depth": null,
-        "clasificador__max_features": "log2",
+        "clasificador__max_features": "sqrt",
         "clasificador__min_samples_leaf": 1,
-        "clasificador__n_estimators": 600
+        "clasificador__n_estimators": 300
       },
-      "f1_macro_cv": 0.41999703339282,
-      "accuracy_test": 0.4476744186046512,
-      "f1_macro_test": 0.3966354586464401,
-      "auc_macro_test": 0.7683331851459652,
-      "ms_por_imagen": 150.5355449999115,
-      "tamano_mb": 7.488246
+      "f1_macro_cv": 0.4195050159725783,
+      "accuracy_test": 0.4550898203592814,
+      "f1_macro_test": 0.41960449596066035,
+      "auc_macro_test": 0.7426693644615683,
+      "ms_por_imagen": 56.44836249985019,
+      "tamano_mb": 3.653431
     },
     "cnn": {
       "archivo": "modelo_cnn.keras",
       "nombre": "CNN desde cero",
-      "f1_macro_val": 0.7105040989090782,
-      "epocas": 24,
-      "accuracy_test": 0.627906976744186,
-      "f1_macro_test": 0.6278793826790531,
-      "auc_macro_test": 0.9045121750838658,
-      "ms_por_imagen": 49.61137599991616,
-      "tamano_mb": 14.633441
+      "f1_macro_val": 0.6735172059578839,
+      "epocas": 56,
+      "accuracy_test": 0.5868263473053892,
+      "f1_macro_test": 0.5928603687370491,
+      "auc_macro_test": 0.8583940491155649,
+      "ms_por_imagen": 36.165478499924575,
+      "tamano_mb": 14.63344
     }
   },
   "python": "3.13.16"
