@@ -77,7 +77,6 @@ with st.sidebar:
         "Forest frente a una **red neuronal convolucional** entrenada desde cero. "
         "El modelo final se eligió por **F1 macro** en un conjunto de prueba independiente."
     )
-    st.markdown("**Integrantes:** ✏️ completar")
     if config:
         st.divider()
         opciones = list(config["modelos"])
