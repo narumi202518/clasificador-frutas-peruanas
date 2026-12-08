@@ -1,53 +1,50 @@
 {
-  "modelo_final": "cnn",
+  "modelo_final": "tradicional",
   "clases": [
+    "cacao",
     "chirimoya",
-    "granadilla",
     "maracuya",
-    "pitahaya",
+    "palta",
     "tuna"
   ],
   "nombres": {
+    "cacao": "Cacao",
     "chirimoya": "Chirimoya",
-    "granadilla": "Granadilla",
     "maracuya": "Maracuyá",
-    "pitahaya": "Pitahaya",
+    "palta": "Palta",
     "tuna": "Tuna"
   },
   "img_size": 128,
-  "fecha_entrenamiento": "2026-12-06 23:27",
+  "fecha_entrenamiento": "2026-12-08 20:46",
   "n_imagenes": {
-    "train": 1025,
-    "val": 149,
-    "test": 167
+    "train": 1031,
+    "val": 228,
+    "test": 159
   },
   "modelos": {
     "tradicional": {
       "archivo": "modelo_tradicional.joblib",
-      "nombre": "Tradicional (Random Forest + rgb)",
+      "nombre": "Tradicional (Regresión Logística + lbp)",
       "hiperparametros": {
-        "clasificador__max_depth": null,
-        "clasificador__max_features": "sqrt",
-        "clasificador__min_samples_leaf": 1,
-        "clasificador__n_estimators": 300
+        "clasificador__C": 0.1
       },
-      "f1_macro_cv": 0.4195050159725783,
-      "accuracy_test": 0.4550898203592814,
-      "f1_macro_test": 0.41960449596066035,
-      "auc_macro_test": 0.7426693644615683,
-      "ms_por_imagen": 56.44836249985019,
-      "tamano_mb": 3.653431
+      "f1_macro_cv": 0.4717353478142722,
+      "accuracy_test": 0.5031446540880503,
+      "f1_macro_test": 0.4799435182158295,
+      "auc_macro_test": 0.7687648528258626,
+      "ms_por_imagen": 18.859049000070627,
+      "tamano_mb": 0.004402
     },
     "cnn": {
       "archivo": "modelo_cnn.keras",
       "nombre": "CNN desde cero",
-      "f1_macro_val": 0.6735172059578839,
-      "epocas": 56,
-      "accuracy_test": 0.5868263473053892,
-      "f1_macro_test": 0.5928603687370491,
-      "auc_macro_test": 0.8583940491155649,
-      "ms_por_imagen": 36.165478499924575,
-      "tamano_mb": 14.63344
+      "f1_macro_val": 0.5036945812807881,
+      "epocas": 19,
+      "accuracy_test": 0.4276729559748428,
+      "f1_macro_test": 0.42964535778095103,
+      "auc_macro_test": 0.7798725470251802,
+      "ms_por_imagen": 29.481908999969164,
+      "tamano_mb": 14.634387
     }
   },
   "python": "3.13.16"
