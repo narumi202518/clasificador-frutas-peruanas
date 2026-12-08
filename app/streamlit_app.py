@@ -32,6 +32,8 @@ DESCRIPCIONES = {
     "aguaymanto": "Baya dorada (*Physalis peruviana*), pequeña y ácida, envuelta en un cáliz seco como de papel.",
     "tuna": "Fruto del cactus (*Opuntia ficus-indica*), ovalado, verde, amarillo o morado, con pequeñas espinas.",
     "maracuya": "Fruto (*Passiflora edulis*) redondo, amarillo o morado, muy aromático y ácido; base de jugos y sours.",
+    "palta": "Fruto tipo baya (*Persea americana*) de cáscara verde o casi negra y pulpa verde cremosa con una pepa grande. El Perú es uno de los mayores exportadores de palta del mundo.",
+    "cacao": "Mazorca del cacao (*Theobroma cacao*), alargada y con surcos, amarilla, roja o morada; sus semillas, envueltas en pulpa blanca, dan el chocolate. Originario de la Amazonía alta.",
 }
 
 st.set_page_config(page_title="Clasificador de frutas peruanas", page_icon="🥭", layout="wide")
@@ -71,7 +73,7 @@ config = cargar_config()
 with st.sidebar:
     st.header("Acerca del proyecto")
     st.markdown(
-        "Clasificador de imágenes de **frutas peruanas** desarrollado para la "
+        "Clasificador de imágenes de **frutas cultivadas en el Perú** desarrollado para la "
         "Práctica Calificada 3. Se compararon descriptores visuales clásicos "
         "(RGB, HOG, LBP, GLCM, SIFT-BoVW) con Regresión Logística, KNN y Random "
         "Forest frente a una **red neuronal convolucional** entrenada desde cero. "
