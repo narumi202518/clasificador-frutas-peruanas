@@ -97,7 +97,7 @@ with st.sidebar:
                    f"{sum(config['n_imagenes'].values())} imágenes")
 
 # ---------------------------------------------------------------- cuerpo ----
-st.title("🥭 Clasificador de frutas peruanas")
+st.title("🥭 Clasificador de frutas cultivadas en el Perú")
 st.write("Sube una fotografía de una fruta y el modelo indicará a qué categoría pertenece.")
 
 if config is None:
