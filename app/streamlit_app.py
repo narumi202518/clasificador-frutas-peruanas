@@ -36,7 +36,7 @@ DESCRIPCIONES = {
     "cacao": "Mazorca del cacao (*Theobroma cacao*), alargada y con surcos, amarilla, roja o morada; sus semillas, envueltas en pulpa blanca, dan el chocolate. Originario de la Amazonía alta.",
 }
 
-st.set_page_config(page_title="Clasificador de frutas peruanas", page_icon="🥭", layout="wide")
+st.set_page_config(page_title="Clasificador de frutas cultivadas en el Perú", page_icon="🥭", layout="wide")
 
 
 # ---------------------------------------------------------------- carga ----
