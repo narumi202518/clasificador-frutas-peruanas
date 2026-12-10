@@ -39,6 +39,7 @@ DESCRIPCIONES = {
 st.set_page_config(page_title="Clasificador de frutas cultivadas en el Perú", page_icon="🥭", layout="wide")
 
 
+
 # ---------------------------------------------------------------- carga ----
 @st.cache_resource
 def cargar_config():
