@@ -1,5 +1,5 @@
 {
-  "modelo_final": "tradicional",
+  "modelo_final": "cnn",
   "clases": [
     "cacao",
     "chirimoya",
@@ -15,11 +15,11 @@
     "tuna": "Tuna"
   },
   "img_size": 128,
-  "fecha_entrenamiento": "2026-12-08 20:46",
+  "fecha_entrenamiento": "2026-12-10 00:20",
   "n_imagenes": {
-    "train": 1031,
-    "val": 228,
-    "test": 159
+    "train": 1061,
+    "val": 183,
+    "test": 158
   },
   "modelos": {
     "tradicional": {
@@ -28,24 +28,24 @@
       "hiperparametros": {
         "clasificador__C": 0.1
       },
-      "f1_macro_cv": 0.4717353478142722,
-      "accuracy_test": 0.5031446540880503,
-      "f1_macro_test": 0.4799435182158295,
-      "auc_macro_test": 0.7687648528258626,
-      "ms_por_imagen": 18.859049000070627,
-      "tamano_mb": 0.004402
+      "f1_macro_cv": 0.4470349934333636,
+      "accuracy_test": 0.47468354430379744,
+      "f1_macro_test": 0.4753682538970754,
+      "auc_macro_test": 0.7601958109898936,
+      "ms_por_imagen": 18.023334499957855,
+      "tamano_mb": 0.004374
     },
     "cnn": {
       "archivo": "modelo_cnn.keras",
       "nombre": "CNN desde cero",
-      "f1_macro_val": 0.5036945812807881,
-      "epocas": 19,
-      "accuracy_test": 0.4276729559748428,
-      "f1_macro_test": 0.42964535778095103,
-      "auc_macro_test": 0.7798725470251802,
-      "ms_por_imagen": 29.481908999969164,
+      "f1_macro_val": 0.5868648090815274,
+      "epocas": 80,
+      "accuracy_test": 0.4936708860759494,
+      "f1_macro_test": 0.4888688783943616,
+      "auc_macro_test": 0.8095960439481733,
+      "ms_por_imagen": 28.136680999978125,
       "tamano_mb": 14.634387
     }
   },
-  "python": "3.13.16"
+  "python": "3.13.18"
 }
