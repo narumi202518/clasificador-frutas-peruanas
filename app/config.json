@@ -1,0 +1,51 @@
+{
+  "modelo_final": "cnn",
+  "clases": [
+    "cacao",
+    "chirimoya",
+    "maracuya",
+    "palta",
+    "tuna"
+  ],
+  "nombres": {
+    "cacao": "Cacao",
+    "chirimoya": "Chirimoya",
+    "maracuya": "Maracuyá",
+    "palta": "Palta",
+    "tuna": "Tuna"
+  },
+  "img_size": 128,
+  "fecha_entrenamiento": "2026-12-10 00:20",
+  "n_imagenes": {
+    "train": 1061,
+    "val": 183,
+    "test": 158
+  },
+  "modelos": {
+    "tradicional": {
+      "archivo": "modelo_tradicional.joblib",
+      "nombre": "Tradicional (Regresión Logística + lbp)",
+      "hiperparametros": {
+        "clasificador__C": 0.1
+      },
+      "f1_macro_cv": 0.4470349934333636,
+      "accuracy_test": 0.47468354430379744,
+      "f1_macro_test": 0.4753682538970754,
+      "auc_macro_test": 0.7601958109898936,
+      "ms_por_imagen": 18.023334499957855,
+      "tamano_mb": 0.004374
+    },
+    "cnn": {
+      "archivo": "modelo_cnn.keras",
+      "nombre": "CNN desde cero",
+      "f1_macro_val": 0.5868648090815274,
+      "epocas": 80,
+      "accuracy_test": 0.4936708860759494,
+      "f1_macro_test": 0.4888688783943616,
+      "auc_macro_test": 0.8095960439481733,
+      "ms_por_imagen": 28.136680999978125,
+      "tamano_mb": 14.634387
+    }
+  },
+  "python": "3.13.18"
+}
